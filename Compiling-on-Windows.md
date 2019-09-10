@@ -1,5 +1,5 @@
 # Install the tools
-On Windows, the recommended tool for compiling Warfork engine is [Microsoft Visual Studio](https://visualstudio.com/en-us/products/visual-studio-express-vs.aspx).
+On Windows, the recommended tool for compiling Warfork engine is [Microsoft Visual Studio](https://visualstudio.com/en-us/products/visual-studio-express-vs.aspx). During installation select "Desktop development with C++" (or at least "MSVC C++ x64/86 build tools").
 
 Once you have installed Visual Studio, you need to install [CMake win64-x64](https://cmake.org/download/).
 
