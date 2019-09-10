@@ -9,7 +9,7 @@ FILE=`mktemp`.deb; wget "https://github.com/Warfork/warfork/blob/master/debian/q
 ## 1.2. Clone git repository and generate the Makefile using CMake
 ```
 git clone https://github.com/Warfork/warfork.git
-cd ./warfork/source/; cmake -DQFUSION_GAME="Warfork" .
+cd ./warfork-qfusion/source/; cmake .
 ```
 
 ## 1.3. Run make
