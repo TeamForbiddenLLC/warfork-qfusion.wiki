@@ -34,7 +34,6 @@ Once you have the git repository cloned and setup, you don't need to repeat step
 
 ```
 git pull
-git submodule update --recursive
 cd source && make
 ```
 
