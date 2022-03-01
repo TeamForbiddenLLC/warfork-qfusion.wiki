@@ -12,16 +12,17 @@ sudo apt-get -y --force-yes install clang cmake build-essential libsdl2-dev libo
 git clone https://github.com/TeamForbiddenLLC/warfork-qfusion.git
 ```
 
-## 1.3a. Generate the Makefile using CMake (with steamlib support)
-```
-Copy the Steamworks SDK (You must be a Steamworks Partner to download the SDK -- Learn more: https://partner.steamgames.com/) to ./warfork-qfusion/third-party/steamworks
-
-cd ./warfork-qfusion/source/; cmake -DBUILD_STEAMLIB=1 .
-```
-
-## 1.3b. Generate the Makefile using CMake (without steamlib support)
+## 1.3a. **WITHOUT STEAMLIB SUPPORT** --- Generate the Makefile using CMake
 ```
 cd ./warfork-qfusion/source/; cmake .
+```
+
+## 1.3b. **WITH STEAMLIB SUPPORT** --- Generate the Makefile using CMake
+
+Copy the Steamworks SDK (You must be a Steamworks Partner to download the SDK -- Learn more: https://partner.steamgames.com/) to ./warfork-qfusion/third-party/steamworks
+
+```
+cd ./warfork-qfusion/source/; cmake -DBUILD_STEAMLIB=1 .
 ```
 
 ## 1.4. Run make
