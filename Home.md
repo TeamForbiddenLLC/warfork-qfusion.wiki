@@ -1,1 +1,1 @@
-Welcome to the warfork-qfusion wiki!
+If you have any questions please contact us on discord! https://warfork.com/discord
