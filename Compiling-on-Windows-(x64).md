@@ -5,7 +5,6 @@
 ```
 git clone https://github.com/TeamForbiddenLLC/warfork-qfusion.git
 ```
-
 ## 1.2. Install the tools
 
 On Windows, the recommended tool for compiling is [Microsoft Visual Studio Community 2017](https://my.visualstudio.com/Downloads?q=visual%20studio%202017&wt.mc_id=o~msft~vscom~older-downloads). During the installation select "Desktop development with C++" (or at least "MSVC C++ x64/86 build tools").
