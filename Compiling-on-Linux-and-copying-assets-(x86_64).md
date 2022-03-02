@@ -32,7 +32,7 @@ make -j8
 
 ## 1.5. Assets
 ```
-cd build && zip -r data0_000_21.pk3 ../../assets/data0_000_21 && zip -r data0_21.pk3 ../../assets/data0_21 && zip -r data0_21pure.pk3 && ../../assets/data0_21pure && zip -r data1_21pure.pk3 ../../assets/data1_21pure
+
 ```
 
 ## 1.6. Run Warfork
