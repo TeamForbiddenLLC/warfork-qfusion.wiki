@@ -46,9 +46,10 @@ Note: You will not be able to connect to servers with sv_pure 1 enabled.
 
 ## 1.7 Update
 
-Once you have the git repository cloned and setup, you don't need to repeat steps 1.1 and 1.2. To keep your binaries updated, run the following commands (assuming you're in the root directory of the cloned repository):
+Once you have the git repository cloned and setup, you don't need to repeat the previous steps. To keep your binaries and assets updated, run the following commands (assuming you're in the root directory of the cloned repository):
 
 ```
 git pull
 cd source && make
+cd ../assets/data0_000_21 && zip -r data0_000_21.pk3 * && mv data0_000_21.pk3 ../../source/build/basewf && cd .. && cd ../assets/data0_21 && zip -r data0_21.pk3 * && mv data0_21.pk3 ../../source/build/basewf && cd .. && cd ../assets/data0_21pure && zip -r data0_21pure.pk3 * && mv data0_21pure.pk3 ../../source/build/basewf && cd .. && cd ../assets/data1_21pure && zip -r data1_21pure.pk3 * && mv data1_21pure.pk3 ../../source/build/basewf && cd .. && cp -R profiles ../source/build/basewf && cp -R configs ../source/build/basewf && cp * ../source/build/basewf
 ```
