@@ -4,7 +4,7 @@
 
 ## 1.1. Install dependencies
 ```
-sudo apt-get -y --force-yes install clang cmake build-essential libsdl2-dev libopenal-dev libvorbis-dev libtheora-dev libfreetype6-dev zlib1g-dev libcurl4-gnutls-dev git
+sudo apt-get -y --force-yes install clang cmake build-essential libsdl2-dev libopenal-dev libvorbis-dev libtheora-dev libfreetype6-dev zlib1g-dev libcurl4-gnutls-dev git zip unzip
 ```
 
 ## 1.2. Clone git repository
@@ -30,23 +30,24 @@ cd ./warfork-qfusion/source/; cmake -DBUILD_STEAMLIB=1 .
 make -j8
 ```
 
+## 1.5. Assets
+```
+cd build && zip -r data0_000_21.pk3 ../../assets/data0_000_21 && zip -r data0_21.pk3 ../../assets/data0_21 && zip -r data0_21pure.pk3 && ../../assets/data0_21pure && zip -r data1_21pure.pk3 ../../assets/data1_21pure
+```
+
+## 1.6. Run Warfork
+
+```
+chmod +x warfork.x86_64
+./warfork.x86_64
+```
+Note: You will not be able to connect to servers with sv_pure 1 enabled.
+
+## 1.7 Update
+
 Once you have the git repository cloned and setup, you don't need to repeat steps 1.1 and 1.2. To keep your binaries updated, run the following commands (assuming you're in the root directory of the cloned repository):
 
 ```
 git pull
 cd source && make
 ```
-
-## 1.5. Assets
-```
-Check back later.
-```
-
-## 1.6. Run Warfork
-
-```
-cd build
-chmod +x warfork.x86_64
-./warfork.x86_64
-```
-Note: You will not be able to connect to servers with sv_pure 1 enabled.
