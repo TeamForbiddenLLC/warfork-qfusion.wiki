@@ -1,6 +1,6 @@
-# 1. Compiling on Ubuntu 16 LTS (Xenial Xerus)
+# 1. Compiling on Ubuntu 14 LTS (Trusty Tahr), Ubuntu 16 LTS (Xenial Xerus), or Ubuntu 18 LTS (Bionic Beaver)
 
-**Note: This guide will only be maintained for Xenial Xerus since Warfork releases are built with it.**
+**Warfork Releases are compiled with Ubuntu 14 LTS (Trusty Tahr) at the moment.**
 
 ## 1.1. Install dependencies
 ```
