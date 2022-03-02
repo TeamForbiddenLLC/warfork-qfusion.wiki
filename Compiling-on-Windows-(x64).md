@@ -20,6 +20,8 @@ Then press Configure, select your Visual Studio version, choose "Use default nat
 
 ![default](https://user-images.githubusercontent.com/51063252/156425004-d81b5272-8f2a-469f-8984-98917c7f42ab.png)
 
+![gen1](https://user-images.githubusercontent.com/51063252/156425334-12ed65ae-f7f5-4d7f-99e3-8d22a0a2a5b8.png)
+
 ## 1.4. Build the binaries
 
 Open `qfusion.sln` in the destination folder in Visual Studio, select the configuration (Debug or Release) and press Ctrl+Shift+B to build (F7 on older versions of Visual Studio).
