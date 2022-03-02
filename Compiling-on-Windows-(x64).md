@@ -27,7 +27,7 @@ Open `qfusion.sln` in the destination folder in Visual Studio, select the config
 
 ![vsreleasedebug](https://user-images.githubusercontent.com/51063252/156424498-7c658f32-8072-42fe-abc5-820eaa057e9f.png)
 
-After building, you can get the binaries in the `build` folder in `source`.
+After building, you can get the binaries in the `build` folder in `source`. You can safely remove any files ending in .exp or .lib if you desire.
 
 ![release1](https://user-images.githubusercontent.com/51063252/156426972-f3ec99b9-f1af-4df6-aa3a-cc808dfb976a.png)
 
