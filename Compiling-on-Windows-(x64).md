@@ -1,0 +1,27 @@
+# 1. Compiling on Windows 10\11 with Visual Studio 2017
+
+## 1.1. Clone git repository
+
+```
+git clone https://github.com/TeamForbiddenLLC/warfork-qfusion.git
+```
+
+## 1.2. Install the tools
+
+On Windows, the recommended tool for compiling is [Microsoft Visual Studio Community 2017](https://my.visualstudio.com/Downloads?q=visual%20studio%202017&wt.mc_id=o~msft~vscom~older-downloads). During the installation select "Desktop development with C++" (or at least "MSVC C++ x64/86 build tools").
+
+Once you have installed Visual Studio, you need to install [CMake win64-x64](https://cmake.org/download/). For the sake of simplicity the Windows x64 Installer (msi) is likely easiest.
+
+## 1.3. Generate the project
+
+In CMake GUI, set the source code folder to the `source` folder in the repository, and the destination to an empty folder.
+
+Then press Configure, select your Visual Studio version, choose "Use default native compilers", click Finish and then press Generate.
+
+## 1.4. Build the binaries
+
+Open `qfusion.sln` in the destination folder in Visual Studio, select the configuration (Debug or Release) and press Ctrl+Shift+B to build (F7 on older versions of Visual Studio).
+
+![vsreleasedebug](https://user-images.githubusercontent.com/51063252/156424498-7c658f32-8072-42fe-abc5-820eaa057e9f.png)
+
+After building, you can get the binaries in the `build` folder in `source`.
