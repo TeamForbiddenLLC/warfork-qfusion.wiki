@@ -33,6 +33,8 @@ After building, you can get the binaries in the `build` folder in `source`. You 
 
 ## 1.5. Assets
 
+From the `assets` folder you can execute the following command to package the assets. It will compress and move them into the correct location in your build directory. This command utilizes [7zip](https://www.7-zip.org/download.html). You might need to manually add 7zip to your User environment variables. 
+
 ```xcopy * ..\source\build\Release\basewf\ && xcopy configs ..\source\build\Release\basewf\configs\ /S && xcopy configs ..\source\build\Release\basewf\profiles\ /S && cd data0_000_21 && 7z a data0_000_21.pk3 -r && move data0_000_21.pk3 ..\..\source\build\Release\basewf && cd.. && cd data0_000_21pure && 7z a data0_000_21pure.pk3 -r && move data0_000_21pure.pk3 ..\..\source\build\Release\basewf && cd.. && cd data0_21 && 7z a data0_21.pk3 -r && move data0_21.pk3 ..\..\source\build\Release\basewf && cd.. && cd data0_21pure && 7z a data0_21pure.pk3 -r && move data0_21pure.pk3 ..\..\source\build\Release\basewf && cd.. && cd data1_21pure && 7z a data1_21pure.pk3 -r && move data1_21pure.pk3 ..\..\source\build\Release\basewf && cd..```
 
 ## 1.5. Run Warfork
