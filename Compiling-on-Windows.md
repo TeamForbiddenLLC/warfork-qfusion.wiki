@@ -37,6 +37,6 @@ From the `assets` folder you can execute the following command to package the as
 
 ```xcopy * ..\source\build\Release\basewf\ && xcopy configs ..\source\build\Release\basewf\configs\ /S && xcopy configs ..\source\build\Release\basewf\profiles\ /S && cd data0_000_21 && 7z a data0_000_21.pk3 -r && move data0_000_21.pk3 ..\..\source\build\Release\basewf && cd.. && cd data0_000_21pure && 7z a data0_000_21pure.pk3 -r && move data0_000_21pure.pk3 ..\..\source\build\Release\basewf && cd.. && cd data0_21 && 7z a data0_21.pk3 -r && move data0_21.pk3 ..\..\source\build\Release\basewf && cd.. && cd data0_21pure && 7z a data0_21pure.pk3 -r && move data0_21pure.pk3 ..\..\source\build\Release\basewf && cd.. && cd data1_21pure && 7z a data1_21pure.pk3 -r && move data1_21pure.pk3 ..\..\source\build\Release\basewf && cd..```
 
-## 1.5. Run Warfork
+## 1.6. Run Warfork
 
 warfork_x86.exe
