@@ -32,7 +32,7 @@ make -j8
 
 ## 1.5. Assets
 ```
-cd ../assets/data0_000_21 && zip -r data0_000_21.pk3 * && mv data0_000_21.pk3 ../../source/build/basewf && cd .. && cd ../assets/data0_21 && zip -r data0_21.pk3 * && mv data0_21.pk3 ../../source/build/basewf && cd .. && cd ../assets/data0_21pure && zip -r data0_21pure.pk3 * && mv data0_21pure.pk3 ../../source/build/basewf && cd .. && cd ../assets/data1_21pure && zip -r data1_21pure.pk3 * && mv data1_21pure.pk3 ../../source/build/basewf && cd .. && cp -R profiles ../source/build/basewf && cp -R configs ../source/build/basewf && cp * ../source/build/basewf
+cd ../assets/data0_000_21 && zip -r data0_000_21.pk3 * && mv data0_000_21.pk3 ../../source/build/basewf && cd .. && cd ../assets/data0_000_21pure && zip -r data0_000_21pure.pk3 * && mv data0_000_21pure.pk3 ../../source/build/basewf && cd .. && cd ../assets/data0_21 && zip -r data0_21.pk3 * && mv data0_21.pk3 ../../source/build/basewf && cd .. && cd ../assets/data0_21pure && zip -r data0_21pure.pk3 * && mv data0_21pure.pk3 ../../source/build/basewf && cd .. && cd ../assets/data1_21pure && zip -r data1_21pure.pk3 * && mv data1_21pure.pk3 ../../source/build/basewf && cd .. && cp -R profiles ../source/build/basewf && cp -R configs ../source/build/basewf && cp * ../source/build/basewf
 ```
 
 ## 1.6. Run Warfork
