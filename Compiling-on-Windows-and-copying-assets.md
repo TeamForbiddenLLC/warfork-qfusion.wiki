@@ -42,3 +42,5 @@ xcopy * ..\source\build\Release\basewf\ && xcopy configs ..\source\build\Release
 ## 1.6. Run Warfork
 
 warfork_x86.exe
+
+Note: You will not be able to connect to servers with sv_pure 1 enabled.
