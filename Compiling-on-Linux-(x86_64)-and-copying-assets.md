@@ -4,7 +4,7 @@
 
 ## 1.1. Install dependencies
 ```
-sudo apt-get -y --force-yes install clang cmake build-essential libsdl2-dev libopenal-dev libfreetype6-dev zlib1g-dev libcurl4-gnutls-dev git zip unzip
+sudo apt-get -y --force-yes install clang cmake build-essential libsdl2-dev libopenal-dev libfreetype6-dev libcurl4-gnutls-dev git zip unzip
 ```
 
 ## 1.2. Clone git repository
