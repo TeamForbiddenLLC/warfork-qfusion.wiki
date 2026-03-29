@@ -1,10 +1,16 @@
-# 1. Compiling on Ubuntu 14 LTS (Trusty Tahr), Ubuntu 16 LTS (Xenial Xerus), or Ubuntu 18 LTS (Bionic Beaver)
+# 1. Compiling
 
 **Warfork Releases are compiled with Ubuntu 14 LTS (Trusty Tahr) at the moment.**
 
 ## 1.1. Install dependencies
+
+### Ubuntu 14 LTS (Trusty Tahr), Ubuntu 16 LTS (Xenial Xerus), or Ubuntu 18 LTS (Bionic Beaver)
 ```
 sudo apt-get -y --force-yes install clang cmake build-essential libsdl2-dev libopenal-dev libvorbis-dev libfreetype6-dev libcurl4-gnutls-dev git zip unzip
+```
+### Fedora
+```
+sudo dnf install -y clang cmake @development-tools SDL2-devel openal-soft-devel libvorbis-devel freetype-devel libcurl-devel git zip unzip
 ```
 
 ## 1.2. Clone git repository
